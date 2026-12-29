@@ -20,7 +20,7 @@ Since 2021, I have been shipping web apps, mobile apps and APIs for teams in Dou
 - **Processia:** a workflow engine that routes requests to the right person. In progress.
 - **EasyDwelling:** a multi-country real estate platform. Clickable prototype.
 
-The code of these three projects is not public yet. I am happy to walk you through it on a call.
+The code of these three projects is private. I am happy to walk you through it on a call.
 
 ## How I work
 
